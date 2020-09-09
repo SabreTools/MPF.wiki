@@ -4,7 +4,7 @@ Welcome to the Wiki for the DICUI project! Here you will find information on the
 * [Introduction](https://github.com/SabreTools/DICUI/wiki/Introduction)
     * [History of the Project](https://github.com/SabreTools/DICUI/wiki/Introduction#history-of-the-project)
     * [Future Development](https://github.com/SabreTools/DICUI/wiki/Introduction#future-development)
-* Feature Overviews
+* Features
     * [Components](https://github.com/SabreTools/DICUI/wiki/Components)
     * [DICUI](https://github.com/SabreTools/DICUI/wiki/DICUI)
     * [DICUI Check](https://github.com/SabreTools/DICUI/wiki/DICUI-Check)
