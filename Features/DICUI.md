@@ -18,6 +18,12 @@ The main window allows the user to do almost everything they need to when it com
 - Start and stop dumping
 - Scan for new drives and media
 - Scan for copy protection without needing a dump
+- Setting custom parameters to send to the base dumping program
+
+The last item above, setting custom parameters have some quirks that need to be addressed:
+- In order to set custom parameters, the checkbox next to the parameter list needs to be toggled. Once you're done, it's recommended to toggle the checkbox again to ensure your changes are reflected back to the UI. Otherwise, if you start dumping, it will prompt you to make sure your edits are what you want to run instead of the settings in the UI.
+- Setting custom parameters overrides anything that is put into the UI. Even if it's not immediately reflected (such as path or system), it will still override anything set there. Keep that in mind if you set both custom parameters and other options in the UI. The recommendation is to do all UI options first, then do custom parameters, if applicable.
+- Custom parameters are validated before attempting to run. This means that each wrapper implementation contains a full list of valid flags and combinations. This can lead to some issues if the base program has updated but DICUI has not. Use that at your own risk.
 
 ### Log Window
 
