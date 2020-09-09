@@ -138,7 +138,6 @@ There are a lot of systems that are technically supported for dumping and verifi
 | `wii` | Nintendo Wii |
 | `wiiu` | Nintendo WiiU |
 | `snescd` | Nintendo-Sony Super Nintendo Entertainment System CD |
-| 
 | `cdi` | Philips Compact Disc-Interactive |
 | `dc` | Sega Dreamcast |
 | `mcd, scd` | Sega Mega-CD / Sega CD / Sega 32X CD |
