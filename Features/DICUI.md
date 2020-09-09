@@ -8,7 +8,7 @@ Below are screenshots representing the various pieces of the UI.
 
 ### Main Window
 
-![Main Window](dicui_main.png)
+[[dicui_main.png]]
 
 The main window allows the user to do almost everything they need to when it comes to running an individual dump. Some of the major highlights include:
 - Selecting a System and Media type to automatically load a dumping profile
@@ -26,14 +26,13 @@ The last item above, setting custom parameters have some quirks that need to be 
 - Custom parameters are validated before attempting to run. This means that each wrapper implementation contains a full list of valid flags and combinations. This can lead to some issues if the base program has updated but DICUI has not. Use that at your own risk.
 
 ### Log Window
-
-![Log Window](dicui_log.png)
+[[dicui_log.png]]
 
 The log window is an optional (but recommended) window that shows the current status and history of program outputs. This is useful in seeing how or why a dump failed as well as any other pieces of information that may be good to track for submitting issues. Please note that this does not include outputs from dumping programs.
 
 ### Options Window
 
-![Options Window](dicui_options.png)
+[[dicui_options.png]]
 
 The options window contains most of the settings that can also be configured in the `DICUI.exe.config` file. The path, dump speed, and redump login sections are fairly self-describing. The options section may need more explanation, so see the list below for those details:
 
