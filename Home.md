@@ -17,5 +17,5 @@ Welcome to the Wiki for the DICUI project! Here you will find information on the
     * [DiscImageCreator](https://github.com/SabreTools/DICUI/wiki/DiscImageCreator)
     * [UmdImageCreator](https://github.com/SabreTools/DICUI/wiki/UmdImageCreator)
 * Development Information
-    * Here be dragons
-    * Here be dragons
+    * [Build a Local Copy](https://github.com/SabreTools/DICUI/wiki/Build-a-Local-Copy)
+    * [Coding Practices](https://github.com/SabreTools/DICUI/wiki/Coding-Practices)
