@@ -178,7 +178,29 @@ There are a lot of systems that are technically supported for dumping and verifi
 
 | Flags | Short Description | Long Description |
 | ----- | ----------------- | ---------------- |
-| `-c=<username>;<password>`<br/>`--credentials=<username>;<password>`<br/>`-c <username> <password>`<br/>`--credentials <username> <password>` | Redump Credentials | Optionally, include Redump credentials for pulling extra information from the site when generating the submission information |
-| `-u=<program>`<br/>`--use=<program>`<br/>`-u <program>`<br/>`--use <program>` | Set dumping program | By default, **DICUI Check** will assume that you are verifying a DiscImageCreator output. If this is not the case, you can set the program using this flag. See [Overview](https://github.com/SabreTools/DICUI/wiki/Overview) for more details about supported programs. |
-| `-p=<path>`<br/>`--path=<path>`<br/>`-p <path>`<br/>`--path <path>` | Set drive path | Optionally, include the path that contains the original media related to the output. This can allow for extra information to be included that would otherwise be skipped without original media. |
-| `-s, --scan` | Scan for protection | **Requires `-p=, --path=`.** Optionally, scan the original media for copy protection using the built-in BurnOutSharp library. |
+| `-c <username> <password>`<br/>`--credentials <username> <password>` | Redump Credentials | Optionally, include Redump credentials for pulling extra information from the site when generating the submission information |
+| `-u <program>`<br/>`--use <program>` | Set dumping program | By default, **DICUI Check** will assume that you are verifying a DiscImageCreator output. If this is not the case, you can set the program using this flag. See [Overview](https://github.com/SabreTools/DICUI/wiki/Overview) for more details about supported programs. |
+| `-p <path>`<br/>`--path <path>` | Set drive path | Optionally, include the path that contains the original media related to the output. This can allow for extra information to be included that would otherwise be skipped without original media. |
+| `-s, --scan` | Scan for protection | **Requires `-p, --path`.** Optionally, scan the original media for copy protection using the built-in BurnOutSharp library. |
+
+## Examples
+
+Verify an IBM PC-Compatible CD dumped by DiscImageCreator and pull information from Redump without the original disc.
+
+    cd ibm -c username password path\to\track.cue
+
+Verify a Sony PlayStation CD dumped with DiscImageCreator, pull information from Redump, and pull information from the disc.
+
+    cd psx -c username password -p D: path\to\track.cue
+
+Verify a Wii disc dumped by CleanRip and pull information from Redump.
+
+    wii wii -c username password -u cleanrip path\to\track.iso
+
+Verify a DVD-Video dumped by Aaru.
+
+    dvd dvdv -u aaru path\to\track.iso
+
+Verify an IBM PC-Compatible DVD dumped by DiscImageCreator, scan for copy protection, and get information from the original disc.
+
+    dvd ibm -p D: -s path\to\track.iso
