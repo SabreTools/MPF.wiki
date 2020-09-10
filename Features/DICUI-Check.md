@@ -204,3 +204,7 @@ Verify a DVD-Video dumped by Aaru.
 Verify an IBM PC-Compatible DVD dumped by DiscImageCreator, scan for copy protection, and get information from the original disc.
 
     dvd ibm -p D: -s path\to\track.iso
+
+Verify a Sony PlayStation Portable UMD dumped with UmdImageCreator.
+
+    umd psp -u uic path\to\track.iso
