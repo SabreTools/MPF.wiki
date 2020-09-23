@@ -3,7 +3,7 @@
     * [Future Development](https://github.com/SabreTools/DICUI/wiki/Introduction#future-development)
 * Features
     * [Components](https://github.com/SabreTools/DICUI/wiki/Components)
-    * [DICUI](https://github.com/SabreTools/DICUI/wiki/DICUI)
+    * [DICUI and DICUI.Avalonia](https://github.com/SabreTools/DICUI/wiki/DICUI)
     * [DICUI Check](https://github.com/SabreTools/DICUI/wiki/DICUI-Check)
 * Supported Programs
     * [Overview](https://github.com/SabreTools/DICUI/wiki/Overview)

@@ -2,6 +2,8 @@
 
 **DICUI** is the main GUI component of the DICUI project. This confusing naming exists because originally, DICUI (the project) contained only a single component: DICUI (the GUI application). Since then, most of the specialzied logic has been abstracted into `DICUI.Library`, a shared DLL that contains parsing, scanning, and submission generation logic.
 
+Please note that **DICUI.Avalonia** is essentially the same thing as the regular GUI, except written in a different UI framework to try to achieve cross-platform compatibility. All of the notes below apply to both GUIs.
+
 ## UI Overview
 
 Below are screenshots representing the various pieces of the UI.
