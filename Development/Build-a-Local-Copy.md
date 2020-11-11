@@ -1,10 +1,10 @@
 # Build a Local Copy
 
-Below is what is required to build the DICUI repo from scratch
+Below is what is required to build the MPF repo from scratch
 
 ## Prerequisites
 
-* The latest source for the DICUI GitHub page
+* The latest source for the MPF GitHub page
 * C# / .NET IDE of your choice (Visual Studio 2019 Community Edition strongly recommended)
 * .NET Framework 4.7.2, and 4.8, and .NET Core 3.1 for development
 * Working knowledge of C#, .NET, and UI design

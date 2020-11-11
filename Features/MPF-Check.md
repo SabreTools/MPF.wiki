@@ -1,10 +1,10 @@
-## DICUI Check
+## MPF Check
 
-**DICUI Check** is an optional commandline component in the DICUI project. This came about as a response to a lack of UI support on the Linux side. The goal of this program is to provide the same powerful library parsing and generation but without having to deal with the actual dumping part.
+**MPF Check** is an optional commandline component in the MPF project. This came about as a response to a lack of UI support on the Linux side. The goal of this program is to provide the same powerful library parsing and generation but without having to deal with the actual dumping part.
 
 ## Usage
 
-`DICUI.Check.exe [standalone] <mediatype> <system> [options] </path/to/output.bin> ...`
+`MPF.Check.exe [standalone] <mediatype> <system> [options] </path/to/output.bin> ...`
 
 Please note that when dealing with outputs that contain multiple, split tracks, you must specific the path to the `.cue` file instead of the first `.bin`. This is due to some internal logic that gets the name for the rest of the output files.
 
@@ -37,7 +37,7 @@ Below is a list of currently dumpable or verifiable media types along with a bri
 
 ## System Types
 
-There are a lot of systems that are technically supported for dumping and verification if only because a lot of media is similarly accessible. For convenience, the list of currently accepted systems below has been separated into categories. Each entry has the short name used for **DICUI Check** along with a brief description.
+There are a lot of systems that are technically supported for dumping and verification if only because a lot of media is similarly accessible. For convenience, the list of currently accepted systems below has been separated into categories. Each entry has the short name used for **MPF Check** along with a brief description.
 
 ### Arcade
 
@@ -179,7 +179,7 @@ There are a lot of systems that are technically supported for dumping and verifi
 | Flags | Short Description | Long Description |
 | ----- | ----------------- | ---------------- |
 | `-c <username> <password>`<br/>`--credentials <username> <password>` | Redump Credentials | Optionally, include Redump credentials for pulling extra information from the site when generating the submission information |
-| `-u <program>`<br/>`--use <program>` | Set dumping program | By default, **DICUI Check** will assume that you are verifying a DiscImageCreator output. If this is not the case, you can set the program using this flag. See [Overview](https://github.com/SabreTools/DICUI/wiki/Overview) for more details about supported programs. |
+| `-u <program>`<br/>`--use <program>` | Set dumping program | By default, **MPF Check** will assume that you are verifying a DiscImageCreator output. If this is not the case, you can set the program using this flag. See [Overview](https://github.com/SabreTools/MPF/wiki/Overview) for more details about supported programs. |
 | `-p <path>`<br/>`--path <path>` | Set drive path | Optionally, include the path that contains the original media related to the output. This can allow for extra information to be included that would otherwise be skipped without original media. |
 | `-s, --scan` | Scan for protection | **Requires `-p, --path`.** Optionally, scan the original media for copy protection using the built-in BurnOutSharp library. |
 

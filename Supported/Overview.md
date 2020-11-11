@@ -1,15 +1,15 @@
 # Dumping Program Overview
 
-DICUI used to only be a frontend for DiscImageCreator (hence the name) but multiple dumpers and parsed outputs are now available. To make it easier on users, below is a table representing the various dumping programs and their relevant features.
+MPF used to only be a frontend for DiscImageCreator (hence the name) but multiple dumpers and parsed outputs are now available. To make it easier on users, below is a table representing the various dumping programs and their relevant features.
 
 | Program Name | Short Name | Can Dump | Can Check | Redump Compatible Output |
 |--------------|------------|----------|-----------|--------------------------|
-| [Aaru](https://github.com/SabreTools/DICUI/wiki/Aaru) | `aaru` | Yes | Yes | Partial |
-| [CleanRip](https://github.com/SabreTools/DICUI/wiki/CleanRip) | `cleanrip` | No | Yes | Partial |
-| [DCDumper](https://github.com/SabreTools/DICUI/wiki/DCDumper) | `dcd` | No | No | Yes |
-| [dd for Windows](https://github.com/SabreTools/DICUI/wiki/dd) | `dd` | Yes | No | No |
-| [DiscImageCreator](https://github.com/SabreTools/DICUI/wiki/DiscImageCreator) | `dic` | Yes | Yes | Yes |
-| [UmdImageCreator](https://github.com/SabreTools/DICUI/wiki/UmdImageCreator) | `uic` | No | Yes | Yes |
+| [Aaru](https://github.com/SabreTools/MPF/wiki/Aaru) | `aaru` | Yes | Yes | Partial |
+| [CleanRip](https://github.com/SabreTools/MPF/wiki/CleanRip) | `cleanrip` | No | Yes | Partial |
+| [DCDumper](https://github.com/SabreTools/MPF/wiki/DCDumper) | `dcd` | No | No | Yes |
+| [dd for Windows](https://github.com/SabreTools/MPF/wiki/dd) | `dd` | Yes | No | No |
+| [DiscImageCreator](https://github.com/SabreTools/MPF/wiki/DiscImageCreator) | `dic` | Yes | Yes | Yes |
+| [UmdImageCreator](https://github.com/SabreTools/MPF/wiki/UmdImageCreator) | `uic` | No | Yes | Yes |
 
 For users who are concerned about having exact matches to submit or verify against Redump, **DiscImageCreator** is essentially your only option. None of the other supported dumping tools can produce the full array of outputs that are used by Redump submissions. This is considered the standard for the Redump project which will likely not change anytime soon.
 
