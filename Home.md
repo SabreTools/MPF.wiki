@@ -6,7 +6,7 @@ Welcome to the Wiki for the MPF project! Here you will find information on the p
     * [Future Development](https://github.com/SabreTools/MPF/wiki/Introduction#future-development)
 * Features
     * [Components](https://github.com/SabreTools/MPF/wiki/Components)
-    * [MPF and MPF.Avalonia](https://github.com/SabreTools/MPF/wiki/MPF)
+    * [MPF](https://github.com/SabreTools/MPF/wiki/MPF)
     * [MPF Check](https://github.com/SabreTools/MPF/wiki/MPF-Check)
 * Supported Programs
     * [Overview](https://github.com/SabreTools/MPF/wiki/Overview)
