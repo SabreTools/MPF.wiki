@@ -1,6 +1,6 @@
 # Introduction
 
-Hello and welcome to the latest info about **MPF**! We are happy that you chose to use our software for your optical disc backup needs. But what exactly is **MPF**? Why does it sound like a rude word? Are you feeling okay? Well, the first two can be answered, but the last one is up to you.
+Hello and welcome to the latest info about **MPF**! We are happy that you chose to use our software for your optical disc backup needs. But what exactly is **MPF**? Why do people keep using it? Are you feeling okay? Well, the first two can be answered, but the last one is up to you.
 
 ## History of the Project
 
@@ -16,4 +16,4 @@ In the most recent history, **darksabre76** has been the primary maintainer of t
 
 Most of the work that needs to be done can be separated into two distinct areas:
 - **UI Design** - A UI written and maintained by a backend programmer is not going to look good. It's stable, but needs a lot of love, so we encourage [Pull Requests](https://github.com/SabreTools/MPF/pulls) for any new or updated functionality.
-- **Program Support** - Unlike what its name suggests, **MPF** does not just support DiscImageCreator anymore. Take a look at the [Overview](https://github.com/SabreTools/MPF/wiki/Overview) for a handy chart about supported programs. Not all of those programs are supported as fully as DiscImageCreator, so help is requested there as well.
+- **Program Support** - MPF does not just support DiscImageCreator anymore. Take a look at the [Overview](https://github.com/SabreTools/MPF/wiki/Overview) for a handy chart about supported programs. Not all of those programs are supported as fully as DiscImageCreator, so help is requested there as well.

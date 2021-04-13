@@ -132,6 +132,7 @@ There are a lot of systems that are technically supported for dumping and verifi
 | `xbox` | Microsoft Xbox |
 | `x360` | Microsoft Xbox 360 |
 | `xb1` | Microsoft Xbox One |
+| `xbseries` | Microsoft Xbox Series X and Series S |
 | `pcecd` | NEC PC-Engine CD / TurboGrafx CD |
 | `pcfx` | NEC PC-FX and PC-FXGA |
 | `gc, ngc` | Ninendo GameCube |
@@ -147,6 +148,7 @@ There are a lot of systems that are technically supported for dumping and verifi
 | `ps2` | Sony PlayStation 2 |
 | `ps3` | Sony PlayStation 3 |
 | `ps4` | Sony PlayStation 4 |
+| `ps5` | Sony PlayStation 5 |
 | `psp` | Sony PlayStation Portable |
 | `vis` | Tandy-Memorex Visual Information System |
 | `nuon` | VM Labs Nuon |
@@ -182,6 +184,7 @@ There are a lot of systems that are technically supported for dumping and verifi
 | `-u <program>`<br/>`--use <program>` | Set dumping program | By default, **MPF Check** will assume that you are verifying a DiscImageCreator output. If this is not the case, you can set the program using this flag. See [Overview](https://github.com/SabreTools/MPF/wiki/Overview) for more details about supported programs. |
 | `-p <path>`<br/>`--path <path>` | Set drive path | Optionally, include the path that contains the original media related to the output. This can allow for extra information to be included that would otherwise be skipped without original media. |
 | `-s, --scan` | Scan for protection | **Requires `-p, --path`.** Optionally, scan the original media for copy protection using the built-in BurnOutSharp library. |
+| `-z, --zip` | Zip logfiles | Optionally, compress the log files into a named zip archive. |
 
 ## Examples
 
