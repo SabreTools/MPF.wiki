@@ -5,9 +5,11 @@
 ## Main Window
 
 [[mpf_main_with_log.png|Main Window - Log Expanded]]
+
 _Main window with log expanded_
 
 [[mpf_main_no_log.png|Main Window - Log Collapsed]]
+
 _Main window with log collapsed_
 
 The main window allows the user to do almost everything they need to when it comes to running an individual dump. Some of the major highlights include:
@@ -46,9 +48,11 @@ The Dumping tab contains all of the options that generically apply to all dumpin
 ### Aaru and DiscImageCreator Tabs
 
 [[mpf_options_aaru_tab.png|Options Window - Aaru Tab]]
+
 _Aaru tab_
 
 [[mpf_options_dic_tab.png|Options Window - DiscImageCreator Tab]]
+
 _DiscImageCreator tab_
 
 These tabs contain settings unique to each of those applications, such as reread counts and special flags for different dumping styles.
