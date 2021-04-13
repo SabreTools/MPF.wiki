@@ -4,10 +4,10 @@
 
 ## Main Window
 
-[[Main Window - Log Expanded|mpf_main_with_log.png]]
+[[mpf_main_with_log.png|Main Window - Log Expanded]]
 _Main window with log expanded_
 
-[[Main Window - Log Collapsed|mpf_main_no_log.png]]
+[[mpf_main_no_log.png|Main Window - Log Collapsed]]
 _Main window with log collapsed_
 
 The main window allows the user to do almost everything they need to when it comes to running an individual dump. Some of the major highlights include:
@@ -33,35 +33,35 @@ The options window contains all of the settings that can also be configured in t
 
 ### Paths Tab
 
-[[Options Window - Path Tab|mpf_options_path_tab.png]]
+[[mpf_options_path_tab.png|Options Window - Path Tab]]
 
 The Paths tab contains settings for the paths to the supported tools, the ability to select which tool is used during dumping, and the default output directory.
 
 ### Dumping Tab
 
-[[Options Window - Dumping Tab|mpf_options_dumping_tab.png]]
+[[mpf_options_dumping_tab.png|Options Window - Dumping Tab]]
 
 The Dumping tab contains all of the options that generically apply to all dumping programs. This includes pre- and post-dump steps, default speed values for the three major types of optical media, and options to change how the dumping process behaves.
 
 ### Aaru and DiscImageCreator Tabs
 
-[[Options Window - Aaru Tab|mpf_options_aaru_tab.png]]
+[[mpf_options_aaru_tab.png|Options Window - Aaru Tab]]
 _Aaru tab_
 
-[[Options Window - DiscImageCreator Tab|mpf_options_dic_tab.png]]
+[[mpf_options_dic_tab.png|Options Window - DiscImageCreator Tab]]
 _DiscImageCreator tab_
 
 These tabs contain settings unique to each of those applications, such as reread counts and special flags for different dumping styles.
 
 ### Logging Tab
 
-[[Options Window - Logging Tab|mpf_options_logging_tab.png]]
+[[mpf_options_logging_tab.png|Options Window - Logging Tab]]
 
 The Logging tab contains options pertaining to output to the log panel, including processing of dumping program outputs.
 
 ### Login Tab
 
-[[Options Window - Login Tab|mpf_options_login_tab.png]]
+[[mpf_options_login_tab.png|Options Window - Login Tab]]
 
 The Login tab currently only contains the ability to add login information for Redump. This may change in the future.
 
@@ -71,13 +71,13 @@ Once a piece of media has finished dumping, and the user has the option enabled,
 
 ### Common Info Tab
 
-[[Disc Information Window - Common Info Tab|mpf_info_common_tab.png]]
+[[mpf_info_common_tab.png|Disc Information Window - Common Info Tab]]
 
 The Common Info tab houses all of the information that is not specific to a single type of media. This includes things like the title of the software, category, region of release, languages supported, and other notes.
 
 ### Ringcode Tabs
 
-[[Disc Information Window - Data Side Tab|mpf_info_data_l0_tab.png]]
+[[mpf_info_data_l0_tab.png|Disc Information Window - Data Side Tab]]
 
 For all supported optical media types, there will be at least two of these tabs present for inputting relevant ringcode information. For media with 2 or more layers in the data, the tabs will update accordingly.
 
