@@ -13,7 +13,6 @@ Below is what is required to build the MPF repo from scratch
 ## Building the Repo
 
 1. Install and configure the IDE you chose on your local machine
-2. `git clone https://github.com/SabreTools/MPF.git`
-3. `git submodule init`
-4. Open the solution in the root of the cloned project directory
-5. Build the solution
+2. `git clone https://github.com/SabreTools/MPF.git --recurse-submodules`
+3. Open the solution in the root of the cloned project directory
+4. Build the solution
