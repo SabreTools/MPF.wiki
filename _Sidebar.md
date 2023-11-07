@@ -11,6 +11,7 @@
   * [CleanRip](https://github.com/SabreTools/MPF/wiki/CleanRip)
   * [DCDumper](https://github.com/SabreTools/MPF/wiki/DCDumper)
   * [DiscImageCreator](https://github.com/SabreTools/MPF/wiki/DiscImageCreator)
+  * [Redumper](https://github.com/SabreTools/MPF/wiki/Redumper)
   * [UmdImageCreator](https://github.com/SabreTools/MPF/wiki/UmdImageCreator)
 * Development Information
   * [Build a Local Copy](https://github.com/SabreTools/MPF#build-instructions)

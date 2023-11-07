@@ -15,5 +15,6 @@ In the most recent history, **darksabre76** has been the primary maintainer of t
 ## Future Development
 
 Most of the work that needs to be done can be separated into two distinct areas:
+
 - **UI Design** - A UI written and maintained by a backend programmer is not going to look good. It's stable, but needs a lot of love, so we encourage [Pull Requests](https://github.com/SabreTools/MPF/pulls) for any new or updated functionality.
 - **Program Support** - MPF does not just support DiscImageCreator anymore. Take a look at the [Overview](https://github.com/SabreTools/MPF/wiki/Overview) for a handy chart about supported programs. Not all of those programs are supported as fully as DiscImageCreator, so help is requested there as well.

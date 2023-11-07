@@ -7,8 +7,8 @@ MPF used to only be a frontend for DiscImageCreator but multiple dumpers and par
 | [Aaru](https://github.com/SabreTools/MPF/wiki/Aaru) | `aaru` | Yes | Yes | Partial |
 | [CleanRip](https://github.com/SabreTools/MPF/wiki/CleanRip) | `cleanrip` | No | Yes | Partial |
 | [DCDumper](https://github.com/SabreTools/MPF/wiki/DCDumper) | `dcd` | No | No | Yes |
-| [dd for Windows](https://github.com/SabreTools/MPF/wiki/dd) | `dd` | Yes | No | No |
 | [DiscImageCreator](https://github.com/SabreTools/MPF/wiki/DiscImageCreator) | `dic` | Yes | Yes | Yes |
+| [Redumper](https://github.com/SabreTools/MPF/wiki/Redumper) | `rd` | Yes | Yes | Yes |
 | [UmdImageCreator](https://github.com/SabreTools/MPF/wiki/UmdImageCreator) | `uic` | No | Yes | Yes |
 
 For users who are concerned about having exact matches to submit or verify against Redump, **DiscImageCreator** is currently the default option. None of the other supported dumping tools can produce the full array of outputs that are used by Redump submissions. This is considered the standard for the Redump project which will likely not change anytime soon.
