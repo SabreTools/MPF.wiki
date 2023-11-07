@@ -13,6 +13,7 @@ _Main window with log expanded_
 _Main window with log collapsed_
 
 The main window allows the user to do almost everything they need to when it comes to running an individual dump. Some of the major highlights include:
+
 - Selecting a System and Media type to automatically load a dumping profile
 - Set the output name and location (automatically set by a combination of media label, settings, and media type)
 - Select the drive to dump
@@ -25,6 +26,7 @@ The main window allows the user to do almost everything they need to when it com
 The log panel is an optional (but recommended) section of the main window that shows the current status and history of program outputs. This is useful in seeing how or why a dump failed as well as any other pieces of information that may be good to track for submitting issues. Please note that this does not include outputs from dumping programs by default.
 
 Setting custom parameters have some quirks that need to be addressed:
+
 - In order to set custom parameters, the checkbox next to the parameter list needs to be toggled. Once you're done, it's recommended to toggle the checkbox again to ensure your changes are reflected back to the UI. Otherwise, if you start dumping, it will prompt you to make sure your edits are what you want to run instead of the settings in the UI.
 - Setting custom parameters overrides anything that is put into the UI. Even if it's not immediately reflected (such as path or system), it will still override anything set there. Keep that in mind if you set both custom parameters and other options in the UI. The recommendation is to do all UI options first, then do custom parameters, if applicable.
 - Custom parameters are validated before attempting to run. This means that each wrapper implementation contains a full list of valid flags and combinations. This can lead to some issues if the base program has updated but MPF has not. Use that at your own risk.
