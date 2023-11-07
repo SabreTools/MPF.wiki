@@ -1,4 +1,4 @@
-## MPF Check
+# MPF Check
 
 **MPF Check** is an optional commandline component in the MPF project. This came about as a response to a lack of UI support on the Linux side. The goal of this program is to provide the same powerful library parsing and generation but without having to deal with the actual dumping part.
 
@@ -158,6 +158,7 @@ There are a lot of systems that are technically supported for dumping and verifi
 | `gamewave` | ZAPiT Games GameWave Family Entertainment System |
 
 ### Other
+
 | Value | Description |
 | ----- | ----------- |
 | `audio, audiocd` | Audio CD |
