@@ -8,8 +8,6 @@
 
 `MPF.Check.exe [standalone] <mediatype> <system> [options] </path/to/output.cue|.iso> ...`
 
-Please note that when dealing with outputs that contain multiple, split tracks, you must specific the path to the `.cue` file instead of the first `.bin`. This is due to some internal logic that gets the name for the rest of the output files.
-
 ## Standalone Options
 
 | Flags | Short Description | Long Description |
