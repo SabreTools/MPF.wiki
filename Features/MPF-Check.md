@@ -2,8 +2,6 @@
 
 **MPF Check** is an optional commandline component in the MPF project. This came about as a response to a lack of UI support on the Linux side. The goal of this program is to provide the same powerful library parsing and generation but without having to deal with the actual dumping part.
 
-**PLEASE NOTE:** Many parts of this page are now out of date due to changes in both the structure of the internal code and changes to the UI. Please use these only as general guidelines until screenshots and other information can be updated.
-
 ## Usage
 
 `MPF.Check.exe [standalone] <mediatype> <system> [options] </path/to/output.cue|.iso> ...`
@@ -181,11 +179,18 @@ There are a lot of systems that are technically supported for dumping and verifi
 
 | Flags | Short Description | Long Description |
 | ----- | ----------------- | ---------------- |
-| `-c <username> <password>`<br/>`--credentials <username> <password>` | Redump Credentials | Optionally, include Redump credentials for pulling extra information from the site when generating the submission information |
 | `-u <program>`<br/>`--use <program>` | Set dumping program | By default, **MPF Check** will assume that you are verifying a DiscImageCreator output. If this is not the case, you can set the program using this flag. See [Overview](https://github.com/SabreTools/MPF/wiki/Overview) for more details about supported programs. |
+| `-c <username> <password>`<br/>`--credentials <username> <password>` | Redump Credentials | Optionally, include Redump credentials for pulling extra information from the site when generating the submission information |
+| `-a`<br/>`--pull-all` | Pull all info | **Requires `--credentials`.** Optionally, pull all disc information from redump, even information that varies between discs with the same data. |
 | `-p <path>`<br/>`--path <path>` | Set drive path | Optionally, include the path that contains the original media related to the output. This can allow for extra information to be included that would otherwise be skipped without original media. |
-| `-s, --scan` | Scan for protection | **Requires `-p, --path`.** Optionally, scan the original media for copy protection using the built-in BinaryObjectScanner library. |
-| `-z, --zip` | Zip logfiles | Optionally, compress the log files into a named zip archive. |
+| `-s`<br/>`--scan` | Scan for protection | **Requires `-p, --path`.** Optionally, scan the original media for copy protection using the built-in BinaryObjectScanner library. |
+| `-f`<br/>`--protect-file` | Save protection file | **Requires `-s, --scan`.** Optionally, output protection information to a separate file. |
+| `-g`<br/>`--hide-drive-letters` | Hide drive letters | **Requires `-f, --protect-file`.** Optionally, hide drive letters in the protection information file (Windows-only). |
+| `-l`<br/>`--load-seed <path>` | Load seed JSON | Optionally, loads a seed submission JSON file for user information. |
+| `-x`<br/>`--suffix` | Add filename suffix | Optionally, adds a suffix to the produced filenames. |
+| `-j`<br/>`--json` | Output JSON | Optionally, outputs a JSON formatted submission information file. |
+| `-z`<br/>`--zip` | Zip logfiles | Optionally, compress the log files into a named zip archive. |
+| `-d`<br/>`--delete` | Delete unecessary files | Optionally, deletes all unnecessary files (auxiliary files produced by the dumping program that are not required for submission). |
 
 ## Examples
 
