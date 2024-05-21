@@ -12,7 +12,9 @@
   * [DCDumper](https://github.com/SabreTools/MPF/wiki/DCDumper)
   * [DiscImageCreator](https://github.com/SabreTools/MPF/wiki/DiscImageCreator)
   * [Redumper](https://github.com/SabreTools/MPF/wiki/Redumper)
+  * [PS3CFW](https://github.com/SabreTools/MPF/wiki/PS3CFW)
   * [UmdImageCreator](https://github.com/SabreTools/MPF/wiki/UmdImageCreator)
+  * [XboxBackupCreator](https://github.com/SabreTools/MPF/wiki/XboxBackupCreator)
 * Development Information
   * [Build a Local Copy](https://github.com/SabreTools/MPF#build-instructions)
   * [Coding Practices](https://github.com/SabreTools/MPF/wiki/Coding-Practices)
