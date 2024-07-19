@@ -184,7 +184,6 @@ There are a lot of systems that are technically supported for dumping and verifi
 | `-a`<br/>`--pull-all` | Pull all info | **Requires `--credentials`.** Optionally, pull all disc information from redump, even information that varies between discs with the same data. |
 | `-p <path>`<br/>`--path <path>` | Set drive path | Optionally, include the path that contains the original media related to the output. This can allow for extra information to be included that would otherwise be skipped without original media. |
 | `-s`<br/>`--scan` | Scan for protection | **Requires `-p, --path`.** Optionally, scan the original media for copy protection using the built-in BinaryObjectScanner library. |
-| `-f`<br/>`--protect-file` | Save protection file | **Requires `-s, --scan`.** Optionally, output protection information to a separate file. |
 | `-g`<br/>`--hide-drive-letters` | Hide drive letters | **Requires `-f, --protect-file`.** Optionally, hide drive letters in the protection information file (Windows-only). |
 | `-l`<br/>`--load-seed <path>` | Load seed JSON | Optionally, loads a seed submission JSON file for user information. |
 | `-x`<br/>`--suffix` | Add filename suffix | Optionally, adds a suffix to the produced filenames. |
