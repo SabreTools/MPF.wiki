@@ -3,7 +3,7 @@
   * [Future Development](https://github.com/SabreTools/MPF/wiki/Introduction#future-development)
 * Features
   * [Components](https://github.com/SabreTools/MPF/wiki/Components)
-  * [MPF](https://github.com/SabreTools/MPF/wiki/MPF)
+  * [MPF UI](https://github.com/SabreTools/MPF/wiki/MPF)
   * [MPF Check](https://github.com/SabreTools/MPF/wiki/MPF-Check)
 * Supported Programs
   * [Overview](https://github.com/SabreTools/MPF/wiki/Overview)
