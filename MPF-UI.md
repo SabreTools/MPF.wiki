@@ -1,6 +1,8 @@
 # MPF
 
-**MPF** is the main GUI component of the Media Preservation Frontend (MPF) project. This confusing naming exists because originally, MPF (the project) contained only a single component: MPF (the GUI application). Since then, most of the specialized logic has been abstracted into `MPF.Core`, a shared DLL that contains parsing, scanning, and submission generation logic. Both MPF the project, and MPF the application, used to be called **DICUI** since they were initially just wrappers for [DiscImageCreator](https://github.com/saramibreak/DiscImageCreator).
+**MPF UI** is the main GUI component of the Media Preservation Frontend (MPF) project. This confusing naming exists because originally, MPF (the project) contained only a single component: MPF (the GUI application). Since then, most of the specialized logic has been abstracted into separate libraries that deal with parsing, scanning, and submission generation logic. Both MPF the project, and MPF the application, used to be called **DICUI** since they were initially just wrappers for [DiscImageCreator](https://github.com/saramibreak/DiscImageCreator).
+
+**Note**: These screenshots are old and the UI may have changed in some places.
 
 ## Main Window
 
