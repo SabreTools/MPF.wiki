@@ -8,4 +8,4 @@
 
 By default, **Redumper** rips media to one of a couple of formats. CD-based media will be ripped to a split `BIN/CUE` format, such that every track has its own file. DVD-based and BD-based media will be ripped to a standard `ISO` format. Also by default, media rips will include a small number of additional files representing various pieces of information about the image, the dumping process, and the original hardware. Most required data is found in the unified `.log` file.
 
-For the purposes of Redump, **Redumper** is becoming the defacto standard for dumping optical media. For up-to-date information about current status, please refer to the [Redumper status](http://wiki.redump.org/index.php?title=Redumper_status) page for more details.
+For the purposes of Redump, **Redumper** is the defacto standard for dumping optical media. For up-to-date information about current status, please refer to the [Redumper status](http://wiki.redump.org/index.php?title=Redumper_status) page for more details.
