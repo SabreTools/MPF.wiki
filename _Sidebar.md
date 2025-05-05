@@ -10,7 +10,6 @@
   * [Overview](https://github.com/SabreTools/MPF/wiki/Overview)
   * [Aaru](https://github.com/SabreTools/MPF/wiki/Aaru)
   * [CleanRip](https://github.com/SabreTools/MPF/wiki/CleanRip)
-  * [DCDumper](https://github.com/SabreTools/MPF/wiki/DCDumper)
   * [DiscImageCreator](https://github.com/SabreTools/MPF/wiki/DiscImageCreator)
   * [Redumper](https://github.com/SabreTools/MPF/wiki/Redumper)
   * [PS3CFW](https://github.com/SabreTools/MPF/wiki/PS3CFW)
