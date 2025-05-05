@@ -6,10 +6,9 @@ MPF used to only be a frontend for DiscImageCreator but multiple dumpers and par
 |--------------|------------|----------|-----------|--------------------------|
 | [Aaru](https://github.com/SabreTools/MPF/wiki/Aaru) | `aaru` | Yes | Yes | Partial |
 | [CleanRip](https://github.com/SabreTools/MPF/wiki/CleanRip) | `cleanrip` | No | Yes | Partial |
-| [DCDumper](https://github.com/SabreTools/MPF/wiki/DCDumper) | `dcd` | No | No | Yes |
 | [DiscImageCreator](https://github.com/SabreTools/MPF/wiki/DiscImageCreator) | `dic` | Yes | Yes | Yes |
-| [Redumper](https://github.com/SabreTools/MPF/wiki/Redumper) | `rd` | Yes | Yes | Yes |
-| PS3 CFW with [GetKey](https://archive.org/download/GetKeyR2GameOS.7z/GetKey-r2-GameOS.7z) | `ps3` | No | Yes | Yes |
+| PS3 CFW with [GetKey](https://archive.org/download/GetKeyR2GameOS.7z/GetKey-r2-GameOS.7z) | `ps3cfw` | No | Yes | Yes |
+| [Redumper](https://github.com/SabreTools/MPF/wiki/Redumper) | `redumper` | Yes | Yes | Yes |
 | [UmdImageCreator](https://github.com/SabreTools/MPF/wiki/UmdImageCreator) | `uic` | No | Yes | Yes |
 | [XboxBackupCreator](https://archive.org/download/xbox-tools/Xbox_Backup_Creator-v2.9.0.425.zip) | `xbc` | No | Yes | Yes |
 
