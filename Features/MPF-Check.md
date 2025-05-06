@@ -15,7 +15,9 @@
 | `-lm, --listmedia` | List media types | Shows a list of *all* possible media types, including ones that are currently unsupported |
 | `-ls, --listsystems` | List systems | Shows a list of *all* possible systems, including the ones that are currently unsupported |
 | `-lp, --listprograms` | List programs | Shows a list of currently supported dumping and verification programs |
-| `-i, --interactive` | Enable interactive mode | Enters a minimal interactive mode to provide a TUI-like interface for users who want it. File paths are still required to be included on the commandline separately. |
+| `-i, --interactive` | Enable interactive mode | Enters a minimal interactive mode to provide a TUI-like interface for users who want it. |
+
+**NOTE:** Interactive mode still requires file paths to be provided, unlike the other standalone options. All options provided in interactive mode will apply to all input paths, the same as the standard options below.
 
 ## Site Codes
 
