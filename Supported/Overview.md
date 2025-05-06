@@ -3,7 +3,7 @@
 MPF used to only be a frontend for DiscImageCreator but multiple dumpers and parsed outputs are now available. To make it easier on users, below is a table representing the various dumping programs and their relevant features.
 
 | Program Name | Short Name | Can Dump | Can Check | Redump Compatible Output |
-|--------------|------------|----------|-----------|--------------------------|
+| --- | --- | --- | --- | --- |
 | [Aaru](https://github.com/SabreTools/MPF/wiki/Aaru) | `aaru` | Yes | Yes | Partial |
 | [CleanRip](https://github.com/SabreTools/MPF/wiki/CleanRip) | `cleanrip` | No | Yes | Partial |
 | [DiscImageCreator](https://github.com/SabreTools/MPF/wiki/DiscImageCreator) | `dic` | Yes | Yes | Yes |

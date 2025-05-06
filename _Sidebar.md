@@ -6,6 +6,7 @@
   * [MPF UI](https://github.com/SabreTools/MPF/wiki/MPF-UI)
   * [MPF CLI](https://github.com/SabreTools/MPF/wiki/MPF-CLI)
   * [MPF Check](https://github.com/SabreTools/MPF/wiki/MPF-Check)
+  * [`config.json` Reference](https://github.com/SabreTools/MPF/wiki/Configuration-JSON)
 * Supported Programs
   * [Overview](https://github.com/SabreTools/MPF/wiki/Overview)
   * [Aaru](https://github.com/SabreTools/MPF/wiki/Aaru)
