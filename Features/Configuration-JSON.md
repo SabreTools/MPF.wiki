@@ -44,8 +44,6 @@ Below are tables representing the various keys that are used in the `config.json
 | `DefaultSystem` | `string?` | "pc" | Default system if none can be detected |
 | `ShowDebugViewMenuItem` | `bool` | `false` | Default output path for dumps |
 
-**NOTE:** Please note that the majority of path values above default to Windows path formatting. This will need to be changed if being used on other platforms, for the time being.
-
 **NOTE:** In the future, `DefaultOutputPath` may apply to **MPF CLI** as well.
 
 ### DefaultSystem Values
