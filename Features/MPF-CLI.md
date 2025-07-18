@@ -4,13 +4,18 @@
 
 ## Usage
 
+`MPF.CLI <standalone>`
+
+OR
+
 `MPF.CLI <mediatype> <system> [options]`
 
 ## Standalone Options
 
 | Flags | Short Description | Long Description |
 | ----- | ----------------- | ---------------- |
-| `-h, -?` | Show help | Displays a help text to show possible options and parameters. |
+| `-h, -?, --help` | Show help | Displays a help text to show possible options and parameters. |
+| `--version` | Print version | Prints the current program version and quits |
 | `-lc, --listcodes` | List supported comment/content site codes | Shows a list of all Redump.org site codes, along with an indicator as to whether they go in the Comments field or the Contents field |
 | `-lm, --listmedia` | List media types | Shows a list of *all* possible media types, including ones that are currently unsupported |
 | `-ls, --listsystems` | List systems | Shows a list of *all* possible systems, including the ones that are currently unsupported |

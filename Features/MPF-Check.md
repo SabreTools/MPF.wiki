@@ -4,13 +4,18 @@
 
 ## Usage
 
-`MPF.Check <mediatype> <system> [options] </path/to/output.cue/iso> ...`
+`MPF.Check <standalone> [/path/to/output.cue/iso] ...`
+
+OR
+
+`MPF.Check <system> [options] </path/to/output.cue/iso> ...`
 
 ## Standalone Options
 
 | Flags | Short Description | Long Description |
 | ----- | ----------------- | ---------------- |
-| `-h, -?` | Show help | Displays a help text to show possible options and parameters. |
+| `-h, -?, --help` | Show help | Displays a help text to show possible options and parameters. |
+| `--version` | Print version | Prints the current program version and quits |
 | `-lc, --listcodes` | List supported comment/content site codes | Shows a list of all Redump.org site codes, along with an indicator as to whether they go in the Comments field or the Contents field |
 | `-lm, --listmedia` | List media types | Shows a list of *all* possible media types, including ones that are currently unsupported |
 | `-ls, --listsystems` | List systems | Shows a list of *all* possible systems, including the ones that are currently unsupported |
@@ -22,24 +27,6 @@
 ## Site Codes
 
 A list of all site codes is maintained at the [Redump Wiki](http://wiki.redump.org/index.php?title=Special_Site_Codes) and will not be mirrored here.
-
-## Media Types
-
-Below is a list of currently dumpable or verifiable media types along with a brief description:
-
-| Value | Description |
-| ----- | ----------- |
-| `bd, bdrom` | Blu-Ray and variants |
-| `cd, cdrom` | Compact Disc and variants |
-| `dvd, dvdrom` | Digital Versatile Disc and variants |
-| `fd, floppy` | Floppy disk and diskette |
-| `gd, gdrom` | Gigabyte Disc |
-| `hddvd` | High Definition Digital Versatile Disc |
-| `hdd` | Hard disk drive and variants |
-| `gc, gamecube` | GameCube Game Disc (Mini-DVD based) |
-| `umd` | Universal Media Disc |
-| `wii` | Wii Optical Disc (DVD based) |
-| `wiiu` | WiiU Optical Disc (BD based) |
 
 ## System Types
 
@@ -194,8 +181,9 @@ There are a lot of systems that are technically supported for dumping and verifi
 | `--load-seed <path>` | Load a seed submission JSON for user information | For advanced use cases, provide a path to a pre-existing submission JSON to avoid having to type in all information manually. |
 | `--no-placeholders` | Disable placeholder values in submission info | When generating the submission outputs, disable putting in placeholder values for required and highly-suggested fields. |
 | `--create-ird` | Create IRD from output files | **PS3 ONLY** Creates a standardized IRD file from the program outputs, if possible. |
+| `--no-retrieve` | Disable retrieving match information from Redump | By default, the program will attempt to be matched against Redump, retrieving a subset of information to fill in the output submission. This disables that ability entirely. |
 | `-c <username> <password>`<br/>`--credentials <username> <password>` | Redump Credentials | Include Redump credentials for pulling extra information from the site when generating the submission information |
-| `--pull-all` | Pull all information from Redump | **Requires `--credentials`.** Pull all disc information from redump, even information that varies between discs with the same data. |
+| `--pull-all` | Pull all information from Redump | **Requires `--credentials`.** Pull all disc information from Redump, even information that varies between discs with the same data. |
 | `-p <drivepath>`<br/>`--path <drivepath>` | Physical drive path for additional checks | Include the path that contains the original media related to the output. This can allow for extra information to be included that would otherwise be skipped without original media. |
 | `-s`<br/>`--scan` | Scan for protection | **Requires `--path`.** Scan the original media for copy protection using the built-in BinaryObjectScanner library. |
 | `--disable-archives` | Disable scanning archives | **Requires `--scan`.** Disable scanning archive contents to speed up processing. Please note that this can result in incomplete protection scanning outputs. |
