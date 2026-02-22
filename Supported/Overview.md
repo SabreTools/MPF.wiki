@@ -7,6 +7,7 @@ MPF used to only be a frontend for DiscImageCreator but multiple dumpers and par
 | [Aaru](https://github.com/SabreTools/MPF/wiki/Aaru) | `aaru` | Yes | Yes | Partial |
 | [CleanRip](https://github.com/SabreTools/MPF/wiki/CleanRip) | `cleanrip` | No | Yes | Partial |
 | [DiscImageCreator](https://github.com/SabreTools/MPF/wiki/DiscImageCreator) | `dic` | Yes | Yes | Yes |
+| [dreamdump](https://github.com/SabreTools/MPF/wiki/dreamdump) | `dreamdump` | No | No | Yes |
 | PS3 CFW with [GetKey](https://archive.org/download/GetKeyR2GameOS.7z/GetKey-r2-GameOS.7z) | `ps3cfw` | No | Yes | Yes |
 | [Redumper](https://github.com/SabreTools/MPF/wiki/Redumper) | `redumper` | Yes | Yes | Yes |
 | [UmdImageCreator](https://github.com/SabreTools/MPF/wiki/UmdImageCreator) | `uic` | No | Yes | Yes |

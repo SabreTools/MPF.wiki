@@ -16,6 +16,7 @@ Welcome to the Wiki for the MPF project! Here you will find information on the p
   * [Aaru](https://github.com/SabreTools/MPF/wiki/Aaru)
   * [CleanRip](https://github.com/SabreTools/MPF/wiki/CleanRip)
   * [DiscImageCreator](https://github.com/SabreTools/MPF/wiki/DiscImageCreator)
+  * [dreamdump](https://github.com/SabreTools/MPF/wiki/dreamdump)
   * [PS3CFW](https://github.com/SabreTools/MPF/wiki/PS3CFW)
   * [Redumper](https://github.com/SabreTools/MPF/wiki/Redumper)
   * [UmdImageCreator](https://github.com/SabreTools/MPF/wiki/UmdImageCreator)
