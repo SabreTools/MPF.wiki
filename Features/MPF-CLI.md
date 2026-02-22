@@ -8,41 +8,24 @@
 
 OR
 
-`MPF.CLI <mediatype> <system> [options]`
+`MPF.CLI <system> [options]`
 
 ## Standalone Options
 
 | Flags | Short Description | Long Description |
 | ----- | ----------------- | ---------------- |
-| `-h, -?, --help` | Show help | Displays a help text to show possible options and parameters. |
-| `--version` | Print version | Prints the current program version and quits |
-| `-lc, --listcodes` | List supported comment/content site codes | Shows a list of all Redump.org site codes, along with an indicator as to whether they go in the Comments field or the Contents field |
-| `-lm, --listmedia` | List media types | Shows a list of *all* possible media types, including ones that are currently unsupported |
-| `-ls, --listsystems` | List systems | Shows a list of *all* possible systems, including the ones that are currently unsupported |
-| `-lp, --listprograms` | List programs | Shows a list of currently supported dumping and verification programs |
-| `-i, --interactive` | Enable interactive mode | Enters a minimal interactive mode to provide a TUI-like interface for users who want it. |
+| `h, ?, help` | Show help | Displays a help text to show possible options and parameters. |
+| `version` | Print version | Prints the current program version and quits |
+| `lc, listcodes` | List supported comment/content site codes | Shows a list of all Redump.org site codes, along with an indicator as to whether they go in the Comments field or the Contents field |
+| `lo, listconfig` | List current configuration values |
+| `lm, listmedia` | List media types | Shows a list of *all* possible media types, including ones that are currently unsupported |
+| `ls, listsystems` | List systems | Shows a list of *all* possible systems, including the ones that are currently unsupported |
+| `lp, listprograms` | List programs | Shows a list of currently supported dumping and verification programs |
+| `i, interactive` | Enable interactive mode | Enters a minimal interactive mode to provide a TUI-like interface for users who want it. |
 
 ## Site Codes
 
 A list of all site codes is maintained at the [Redump Wiki](http://wiki.redump.org/index.php?title=Special_Site_Codes) and will not be mirrored here.
-
-## Media Types
-
-Below is a list of currently dumpable or verifiable media types along with a brief description:
-
-| Value | Description |
-| ----- | ----------- |
-| `bd, bdrom` | Blu-Ray and variants |
-| `cd, cdrom` | Compact Disc and variants |
-| `dvd, dvdrom` | Digital Versatile Disc and variants |
-| `fd, floppy` | Floppy disk and diskette |
-| `gd, gdrom` | Gigabyte Disc |
-| `hddvd` | High Definition Digital Versatile Disc |
-| `hdd` | Hard disk drive and variants |
-| `gc, gamecube` | GameCube Game Disc (Mini-DVD based) |
-| `umd` | Universal Media Disc |
-| `wii` | Wii Optical Disc (DVD based) |
-| `wiiu` | WiiU Optical Disc (BD based) |
 
 ## System Types
 
@@ -196,15 +179,34 @@ Unlike [MPF Check](https://github.com/SabreTools/MPF/wiki/MPF-Check), **MPF CLI*
 | Flags | Short Description | Long Description |
 | ----- | ----------------- | ---------------- |
 | `-u <program>`<br/>`--use <program>` | Override default dumping program | Instead of using the dumping program defined in the configuration file, set a different program for this run. See [Overview](https://github.com/SabreTools/MPF/wiki/Overview) for more details about supported programs. |
+| `-t <type>`<br/>`--mediatype <type>` | Set media type for dumping | **REQUIRED for DiscImageCreator only.** Explicitly set the media type for dumping. For most programs, this only affects default parameters and dumping speed. See below for accepted values. |
 | `-d <devicepath>`<br/>`--device <devicepath>` | Physical drive path | **REQUIRED if no custom parameters are set.** Set the physical device path to use for dumping. e.g. `D:\` or `/dev/sg0` |
 | `-m <dirpath>`<br/>`--mounted <dirpath>` | Mounted filesystem path for additional checks | Set a separate path to be used for filesystem checks, such as copy protection scanning. |
-| `-f "<filepath>"`<br/>`--file "<filepath>"` | Output file path | **REQUIRED if no custom parameters are set.** Set the output file path to be used during dumping. This file path should include both the directory and filename. e.g. `C:\ISO\track.bin` or `/home/mpf/iso/track.bin` |
+| `-f "<filepath>"`<br/>`--file "<filepath>"` | Output file path | Set the output file path to be used during dumping, otherwise a default output path will be used. This file path should include both the directory and filename. e.g. `C:\ISO\track.bin` or `/opt/mpf/iso/track.bin`. |
 | `-s <speed>`<br/>`--speed <speed>` | Override default dumping speed | Instead of using the default dumping speeds defined in the configuration file, set a different speed for this run. |
 | `-c "<params>"`<br/>`--custom "<params>"` | Custom parameters to use | Instead of using the default parameters generated for the media type and system combination provided, use an alternative set of parameters instead. |
 
 **WARNING:** Custom dumping parameters, if used, will fully replace the default parameters All dumping parameters need to be supplied if doing this. Otherwise, both a drive path and output file path are required.
 
 **NOTE:** Mounted filesystem path is only recommended on OSes that require block device dumping, usually Linux and macOS.
+
+### Media Types
+
+Below is a list of currently dumpable or verifiable media types along with a brief description:
+
+| Value | Description |
+| ----- | ----------- |
+| `bd, bdrom` | Blu-Ray and variants |
+| `cd, cdrom` | Compact Disc and variants |
+| `dvd, dvdrom` | Digital Versatile Disc and variants |
+| `fd, floppy` | Floppy disk and diskette |
+| `gd, gdrom` | Gigabyte Disc |
+| `hddvd` | High Definition Digital Versatile Disc |
+| `hdd` | Hard disk drive and variants |
+| `gc, gamecube` | GameCube Game Disc (Mini-DVD based) |
+| `umd` | Universal Media Disc |
+| `wii` | Wii Optical Disc (DVD based) |
+| `wiiu` | WiiU Optical Disc (BD based) |
 
 ## Examples
 

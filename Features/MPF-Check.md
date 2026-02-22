@@ -14,13 +14,14 @@ OR
 
 | Flags | Short Description | Long Description |
 | ----- | ----------------- | ---------------- |
-| `-h, -?, --help` | Show help | Displays a help text to show possible options and parameters. |
-| `--version` | Print version | Prints the current program version and quits |
-| `-lc, --listcodes` | List supported comment/content site codes | Shows a list of all Redump.org site codes, along with an indicator as to whether they go in the Comments field or the Contents field |
-| `-lm, --listmedia` | List media types | Shows a list of *all* possible media types, including ones that are currently unsupported |
-| `-ls, --listsystems` | List systems | Shows a list of *all* possible systems, including the ones that are currently unsupported |
-| `-lp, --listprograms` | List programs | Shows a list of currently supported dumping and verification programs |
-| `-i, --interactive` | Enable interactive mode | Enters a minimal interactive mode to provide a TUI-like interface for users who want it. |
+| `h, ?, help` | Show help | Displays a help text to show possible options and parameters. |
+| `version` | Print version | Prints the current program version and quits |
+| `lc, listcodes` | List supported comment/content site codes | Shows a list of all Redump.org site codes, along with an indicator as to whether they go in the Comments field or the Contents field |
+| `lo, listconfig` | List current configuration values |
+| `lm, listmedia` | List media types | Shows a list of *all* possible media types, including ones that are currently unsupported |
+| `ls, listsystems` | List systems | Shows a list of *all* possible systems, including the ones that are currently unsupported |
+| `lp, listprograms` | List programs | Shows a list of currently supported dumping and verification programs |
+| `i, interactive` | Enable interactive mode | Enters a minimal interactive mode to provide a TUI-like interface for users who want it. |
 
 **NOTE:** Interactive mode still requires file paths to be provided, unlike the other standalone options. All options provided in interactive mode will apply to all input paths, the same as the standard options below.
 
@@ -182,8 +183,9 @@ There are a lot of systems that are technically supported for dumping and verifi
 | `--no-placeholders` | Disable placeholder values in submission info | When generating the submission outputs, disable putting in placeholder values for required and highly-suggested fields. |
 | `--create-ird` | Create IRD from output files | **PS3 ONLY** Creates a standardized IRD file from the program outputs, if possible. |
 | `--no-retrieve` | Disable retrieving match information from Redump | By default, the program will attempt to be matched against Redump, retrieving a subset of information to fill in the output submission. This disables that ability entirely. |
-| `-c <username> <password>`<br/>`--credentials <username> <password>` | Redump Credentials | Include Redump credentials for pulling extra information from the site when generating the submission information |
-| `--pull-all` | Pull all information from Redump | **Requires `--credentials`.** Pull all disc information from Redump, even information that varies between discs with the same data. |
+| `-U <username>`<br/>`--username <username>` | Redump Username | **Requires `--password`.** Include Redump credentials for pulling extra information from the site when generating the submission information |
+| `-P <password>`<br/>`--password <password>` | Redump Password | **Requires `--username`.** Include Redump credentials for pulling extra information from the site when generating the submission information |
+| `--pull-all` | Pull all information from Redump | **Requires `--username` and `--password`.** Pull all disc information from Redump, even information that varies between discs with the same data. |
 | `-p <drivepath>`<br/>`--path <drivepath>` | Physical drive path for additional checks | Include the path that contains the original media related to the output. This can allow for extra information to be included that would otherwise be skipped without original media. |
 | `-s`<br/>`--scan` | Scan for protection | **Requires `--path`.** Scan the original media for copy protection using the built-in BinaryObjectScanner library. |
 | `--disable-archives` | Disable scanning archives | **Requires `--scan`.** Disable scanning archive contents to speed up processing. Please note that this can result in incomplete protection scanning outputs. |
@@ -193,6 +195,7 @@ There are a lot of systems that are technically supported for dumping and verifi
 | `-j`<br/>`--json` | Enable submission JSON output | Outputs a JSON formatted submission information file, including all standard information from the outputs. |
 | `--include-artifacts` | Include artifacts in JSON | **Requires `--json`.** Include all relevant output files as encoded artifacts in the output JSON file. Binary files are encoded using Base64. The JSON output will then be compressed using gzip compression. |
 | `-z`<br/>`--zip` | Enable log file compression | Compress the log files into a named Zip archive. |
+| `--log-compression` | Set the log compression type | **Requires `--zip`.** One of the following values: `deflate` (Default DEFLATE), `max` (DEFLATE maximum), `zstd` (Zstd Level 19) |
 | `-d`<br/>`--delete` | Enable unnecessary file deletion | Deletes all unnecessary files (auxiliary files produced by the dumping program that are not required for submission). |
 
 ## Examples
