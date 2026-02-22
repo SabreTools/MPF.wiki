@@ -23,15 +23,15 @@ OR
 | `lp, listprograms` | List programs | Shows a list of currently supported dumping and verification programs |
 | `i, interactive` | Enable interactive mode | Enters a minimal interactive mode to provide a TUI-like interface for users who want it. |
 
-## Site Codes
+### Site Codes
 
 A list of all site codes is maintained at the [Redump Wiki](http://wiki.redump.org/index.php?title=Special_Site_Codes) and will not be mirrored here.
 
-## Media Types
+### Media Types
 
 A list of all supported media types is available in the [Supported Media Types](https://github.com/SabreTools/MPF/wiki/Overview#supported-media-types) section of the overview.
 
-## System Types
+### System Types
 
 A list of all supported system types is available in the [Supported Systems](https://github.com/SabreTools/MPF/wiki/Overview#supported-systems) section of the overview.
 
