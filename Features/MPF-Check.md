@@ -63,25 +63,29 @@ A list of all supported system types is available in the [Supported Systems](htt
 
 ## Examples
 
-Verify an IBM PC-Compatible CD dumped by DiscImageCreator and pull information from Redump without the original disc.
+Enter interactive mode to verify an IBM PC-Compatible CD dumped with Redumper.
 
-    pc -c username password path\to\track.cue
+    i path\to\track.cue
+
+Verify an IBM PC-Compatible CD dumped by Redumper and pull information from Redump without the original disc.
+
+    pc -u redumper -U username -P password path\to\track.cue
 
 Verify a Sony PlayStation CD dumped with DiscImageCreator, pull information from Redump, and pull information from the disc.
 
-    psx -c username password -p D: path\to\track.cue
+    psx -u dic -U username -P password -p D: path\to\track.cue
 
 Verify a Wii disc dumped by CleanRip and pull information from Redump.
 
-    wii -c username password -u cleanrip path\to\track.iso
+    wii -u cleanrip -U username -P password path\to\track.iso
 
 Verify a DVD-Video dumped by Aaru.
 
     dvd-video -u aaru path\to\track.iso
 
-Verify an IBM PC-Compatible DVD dumped by DiscImageCreator, scan for copy protection, and get information from the original disc.
+Verify an IBM PC-Compatible DVD dumped by Redumper, scan for copy protection, and get information from the original disc.
 
-    pc -p D: -s path\to\track.iso
+    pc -u redumper -p D: -s path\to\track.iso
 
 Verify a Sony PlayStation Portable UMD dumped with UmdImageCreator.
 

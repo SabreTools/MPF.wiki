@@ -55,6 +55,10 @@ Unlike [MPF Check](https://github.com/SabreTools/MPF/wiki/MPF-Check), **MPF CLI*
 
 ## Examples
 
+Enter interactive mode to dump any disc.
+
+    i
+
 Dump an IBM PC-Compatible CD on Windows, using the configuration-defined dumping program.
 
     pc -d D:\ -f C:\ISO\track.bin
@@ -67,6 +71,6 @@ Dump a DVD-Video on Linux, overriding the configuration-defined dumping program 
 
     dvd-video -u aaru -d /dev/sg0 -m /mnt/dvd -f /home/mpf/iso/track.iso
 
-Dump an IBM PC-Compatible DVD on Windows with fully custom parameters.
+Dump an IBM PC-Compatible DVD on Windows with fully custom parameters assuming DiscImageCreator is the default dumping program.
 
     pc -c "dvd D track.iso 8 /rr 2000"
