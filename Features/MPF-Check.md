@@ -16,7 +16,7 @@ OR
 | ----- | ----------------- | ---------------- |
 | `h, ?, help` | Show help | Displays a help text to show possible options and parameters. |
 | `version` | Print version | Prints the current program version and quits |
-| `lc, listcodes` | List supported comment/content site codes | Shows a list of all Redump.org site codes, along with an indicator as to whether they go in the Comments field or the Contents field |
+| `lc, listcodes` | List supported comment/content site codes | Shows a list of all Redump.info site codes, along with an indicator as to whether they go in the Comments field or the Contents field |
 | `lo, listconfig` | List current configuration values |
 | `lm, listmedia` | List media types | Shows a list of *all* possible media types, including ones that are currently unsupported |
 | `ls, listsystems` | List systems | Shows a list of *all* possible systems, including the ones that are currently unsupported |
@@ -27,7 +27,7 @@ OR
 
 ### Site Codes
 
-A list of all site codes is maintained at the [Redump Wiki](http://wiki.redump.org/index.php?title=Special_Site_Codes) and will not be mirrored here.
+A list of all site codes is maintained at the [Redump Wiki](https://wiki.redump.info/index.php?title=Special_Site_Codes) and will not be mirrored here.
 
 ### Media Types
 

@@ -65,7 +65,7 @@ The Programs tab contains all the dumping program-specific settings. These may b
 
 ![options_login](https://github.com/SabreTools/MPF/assets/138427222/81a4c397-2649-4923-b845-9507cc330bb4)
 
-The Login tab currently only contains the ability to add login information for Redump. This allows MPF to check your hashes against the redump.org database, and pull relevant information to help fill out your submission info for you.
+The Login tab currently only contains the ability to add login information for Redump. This allows MPF to check your hashes against the redump.info database, and pull relevant information to help fill out your submission info for you.
 
 ## Disc Information Window
 
@@ -95,10 +95,10 @@ The Contents Tab contains information regarding different types of content prese
 
 For all supported optical media types, there will be a section for information regarding each layer and type of ringcodes.
 
-For more information about ringcodes, please see the **Ring Code Guide** button at the bottom of the window or the [Ring Code Guide|http://wiki.redump.org/index.php?title=Ring_Code_Guide) on the Redump wiki.
+For more information about ringcodes, please see the **Ring Code Guide** button at the bottom of the window or the [Ring Code Guide|https://wiki.redump.info/index.php?title=Ring_Code_Guide) on the Redump wiki.
 
 ### Read-Only Info Tab
 
 ![di_readonly](https://github.com/SabreTools/MPF/assets/138427222/c7acbdab-1e06-4492-9607-9fbefdaff008)
 
-The Read-Only Tab contains information that MPF has obtained from the dump and will be included in the submission, but cannot be edited by the user, such as Header and PVD information. If Login information is provided in the settings, matching redump.org disc IDs will also be provided.
+The Read-Only Tab contains information that MPF has obtained from the dump and will be included in the submission, but cannot be edited by the user, such as Header and PVD information. If Login information is provided in the settings, matching redump.info disc IDs will also be provided.
