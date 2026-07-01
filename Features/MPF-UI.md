@@ -95,7 +95,7 @@ The Contents Tab contains information regarding different types of content prese
 
 For all supported optical media types, there will be a section for information regarding each layer and type of ringcodes.
 
-For more information about ringcodes, please see the **Ring Code Guide** button at the bottom of the window or the [Ring Code Guide|https://wiki.redump.info/index.php?title=Ring_Code_Guide) on the Redump wiki.
+For more information about ringcodes, please see the **Ring Code Guide** button at the bottom of the window or the [Ring Code Guide](https://wiki.redump.info/index.php?title=Ring_Code_Guide) on the Redump wiki.
 
 ### Read-Only Info Tab
 
